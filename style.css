@@ -47,7 +47,29 @@ body {
   align-items: center;
   gap: 1rem;
 }
+.nav-wrap ul,
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
 
+.nav-wrap li,
+nav li {
+  display: inline-flex;
+  align-items: center;
+}
+
+.nav-wrap a,
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.4rem 0.6rem;
+}
 .brand {
   font-size: 1.35rem;
   font-weight: 700;
