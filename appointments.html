@@ -1,75 +1,82 @@
 <!DOCTYPE html>
-<html lang="am">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ኤፍታሕ ሆስፒታል | Eftah Hospital - Appointments</title>
+  <title>Appointments | ኤፍታሕ ሆስፒታል - Eftah Hospital</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <div class="nav-wrap">
-      <div class="brand">ኤፍታሕ ሆስፒታል | Eftah Hospital</div>
-      <nav>
-        <a href="index.html">መነሻ | Home</a>
-        <a href="departments.html">ክፍሎች | Departments</a>
-        <a href="doctors.html">ሐኪሞች | Doctors</a>
-        <a href="appointments.html" class="active">ቀጠሮ | Appointments</a>
-        <a href="contact.html">አድራሻ | Contact</a>
-      </nav>
-    </div>
+  <header class="site-header">
+    <nav class="site-nav">
+      <a href="index.html" class="brand-logo">ኤፍታሕ ሆስፒታል | Eftah Hospital</a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home / መነሻ</a></li>
+        <li><a href="departments.html">Departments / ክፍሎች</a></li>
+        <li><a href="doctors.html">Doctors / ሐኪሞች</a></li>
+        <li><a href="appointments.html" class="nav-active">Appointments / ቀጠሮ</a></li>
+        <li><a href="portal.html">Patient Portal / የታካሚ ገጽ</a></li>
+        <li><a href="contact.html">Contact / አግኙን</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main>
-    <section class="hero">
-      <h1>ቀጠሮ ይያዙ | Book an Appointment</h1>
-      <p>
-        በኤፍታሕ ሆስፒታል ለመታከም ከታች ያለውን ቅጽ ይሙሉ።
-        Fill in the form below to request a consultation at Eftah Hospital.
-      </p>
-    </section>
-
-    <section class="card" style="max-width: 650px; margin: 0 auto;">
-      <form action="#" method="post">
-        <p>
-          <label for="pname">ሙሉ ስም | Patient Full Name:</label>
-          <input type="text" id="pname" name="pname" required placeholder="Enter full name / ሙሉ ስም ያስገቡ" />
+  <main class="page-main">
+    <div class="portal-shell">
+      <section class="portal-panel">
+        <h1 class="portal-title">Book an Appointment / ቀጠሮ ይያዙ</h1>
+        <p class="portal-subtitle">
+          Select your department and doctor, or visit the <a href="portal.html" class="inline-link">Patient Portal</a> to sign in or create an account.
         </p>
 
-        <p>
-          <label for="phone">ስልክ ቁጥር | Phone Number:</label>
-          <input type="tel" id="phone" name="phone" required placeholder="e.g. +251-900-000-000" />
-        </p>
+        <form action="dashboard.html" method="get" class="portal-form">
+          <div class="form-row">
+            <label for="appt-name">Full Name / ሙሉ ስም</label>
+            <input type="text" id="appt-name" name="fullName" required placeholder="Abaynesh Mekonen" />
+          </div>
 
-        <p>
-          <label for="dept">የሕክምና ክፍል ይምረጡ | Select Department:</label>
-          <select id="dept" name="dept">
-            <option value="internal">የውስጥ ደዌ | Internal Medicine</option>
-            <option value="pediatrics">የሕፃናት ሕክምና | Pediatrics</option>
-            <option value="cardiology">የልብ ሕክምና | Cardiology</option>
-            <option value="maternity">ማዋለድ እና ሴቶች | Maternity &amp; Gynecology</option>
-            <option value="surgery">ጠቅላላ ቀዶ ሕክምና | General Surgery</option>
-            <option value="lab">ፋርማሲ እና ላቦራቶሪ | Pharmacy &amp; Laboratory</option>
-          </select>
-        </p>
+          <div class="form-row">
+            <label for="appt-dept">Department / ክፍል</label>
+            <select id="appt-dept" name="department">
+              <option value="Internal Medicine">የውስጥ ደዌ | Internal Medicine</option>
+              <option value="Pediatrics">የሕፃናት ሕክምና | Pediatrics</option>
+              <option value="Cardiology">የልብ ሕክምና | Cardiology</option>
+              <option value="Maternity & Gynecology">የማዋለድ እና ሴቶች | Maternity &amp; Gynecology</option>
+              <option value="General Surgery">ጠቅላላ ቀዶ ሕክምና | General Surgery</option>
+              <option value="Pharmacy & Laboratory">ፋርማሲ እና ላቦራቶሪ | Pharmacy &amp; Laboratory</option>
+            </select>
+          </div>
 
-        <p>
-          <label for="date">የሚመርጡት ቀን | Preferred Appointment Date:</label>
-          <input type="date" id="date" name="date" required />
-        </p>
+          <div class="form-row">
+            <label for="appt-doctor">Doctor / ሐኪም</label>
+            <select id="appt-doctor" name="doctor">
+              <option value="Dr. Selamawit Tadesse">ዶ/ር ሰላማዊት ታደሰ | Dr. Selamawit Tadesse</option>
+              <option value="Dr. Hana Gebremedhin">ዶ/ር ሃና ገብረመድህን | Dr. Hana Gebremedhin</option>
+              <option value="Dr. Dawit Bekele">ዶ/ር ዳዊት በቀለ | Dr. Dawit Bekele</option>
+              <option value="Dr. Bethlehemwork Kebede">ዶ/ር ቤተልሄም ከበደ | Dr. Bethlehemwork Kebede</option>
+              <option value="Dr. Yonas Alemayehu">ዶ/ር ዮናስ አለማየሁ | Dr. Yonas Alemayehu</option>
+              <option value="Dr. Samuel Hailu">ዶ/ር ሳሙኤል ኃይሉ | Dr. Samuel Hailu</option>
+            </select>
+          </div>
 
-        <p>
-          <label for="message">የሕክምና ምክንያት | Reason for Visit / Symptoms:</label>
-          <textarea id="message" name="message" rows="4" placeholder="Brief description / አጭር ማብራሪያ..."></textarea>
-        </p>
+          <div class="form-row">
+            <label for="appt-date">Preferred Date / የተመረጠ ቀን</label>
+            <input type="date" id="appt-date" name="preferredDate" value="2026-12-16" required />
+          </div>
 
-        <button type="submit">ቀጠሮ ያስገቡ | Submit Appointment Request</button>
-      </form>
-    </section>
+          <div class="form-row">
+            <label for="appt-notes">Reason for Visit / የቀጠሮ ምክንያት</label>
+            <input type="text" id="appt-notes" name="notes" placeholder="Consultation, lab test, follow-up" />
+          </div>
+
+          <button type="submit" class="portal-submit-btn">Submit Appointment / ቀጠሮ ያስገቡ</button>
+        </form>
+      </section>
+    </div>
   </main>
 
-  <footer>
-    <p>ኤፍታሕ ሆስፒታል | Eftah Hospital &copy; 2026 | Appointment Scheduling</p>
+  <footer class="site-footer">
+    <p>&copy; 2026 Eftah Hospital (ኤፍታሕ ሆስፒታል) | Prepared by: ABAYNESH MEKONEN | ID: UGR/194331/17 | Section: 1</p>
   </footer>
 </body>
 </html>

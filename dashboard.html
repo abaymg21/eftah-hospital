@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patient Dashboard | ኤፍታሕ ሆስፒታል - Eftah Hospital</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav">
+      <a href="index.html" class="brand-logo">ኤፍታሕ ሆስፒታል | Eftah Hospital</a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home / መነሻ</a></li>
+        <li><a href="departments.html">Departments / ክፍሎች</a></li>
+        <li><a href="doctors.html">Doctors / ሐኪሞች</a></li>
+        <li><a href="appointments.html">Appointments / ቀጠሮ</a></li>
+        <li><a href="portal.html" class="nav-active">Patient Portal / የታካሚ ገጽ</a></li>
+        <li><a href="contact.html">Contact / አግኙን</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <div class="dash-shell">
+      <section class="dash-card">
+        <div class="dash-header-row">
+          <div>
+            <h1 class="dash-patient-name">Welcome, Abaynesh Mekonen / እንኳን ደህና መጡ አባይነሽ መኮንን</h1>
+            <p class="dash-patient-meta">
+              Patient ID: <strong>PAT-1001</strong> | Blood Type: <strong>O+</strong> | Account Status: <strong>Verified</strong>
+            </p>
+          </div>
+          <a href="portal.html" class="dash-logout-btn">Logout / ውጣ</a>
+        </div>
+      </section>
+
+      <section class="dash-card">
+        <h3>Online Check-In / የመስመር ላይ መመዝገቢያ</h3>
+        <form action="#checkin-confirmed" method="get">
+          <div class="checkin-grid">
+            <div class="checkin-field">
+              <label for="checkin-dept">Department / ክፍል</label>
+              <select id="checkin-dept" name="department">
+                <option value="Internal Medicine">የውስጥ ደዌ | Internal Medicine</option>
+                <option value="Pediatrics">የሕፃናት ሕክምና | Pediatrics</option>
+                <option value="Cardiology">የልብ ሕክምና | Cardiology</option>
+                <option value="Maternity & Gynecology">የማዋለድ እና ሴቶች | Maternity &amp; Gynecology</option>
+                <option value="General Surgery">ጠቅላላ ቀዶ ሕክምና | General Surgery</option>
+                <option value="Pharmacy & Laboratory">ፋርማሲ እና ላቦራቶሪ | Pharmacy &amp; Laboratory</option>
+              </select>
+            </div>
+
+            <div class="checkin-field">
+              <label for="checkin-doctor">Doctor / ሐኪም</label>
+              <select id="checkin-doctor" name="doctor">
+                <option value="Dr. Selamawit Tadesse">ዶ/ር ሰላማዊት ታደሰ | Dr. Selamawit Tadesse</option>
+                <option value="Dr. Hana Gebremedhin">ዶ/ር ሃና ገብረመድህን | Dr. Hana Gebremedhin</option>
+                <option value="Dr. Dawit Bekele">ዶ/ር ዳዊት በቀለ | Dr. Dawit Bekele</option>
+                <option value="Dr. Bethlehemwork Kebede">ዶ/ር ቤተልሄም ከበደ | Dr. Bethlehemwork Kebede</option>
+                <option value="Dr. Yonas Alemayehu">ዶ/ር ዮናስ አለማየሁ | Dr. Yonas Alemayehu</option>
+                <option value="Dr. Samuel Hailu">ዶ/ር ሳሙኤል ኃይሉ | Dr. Samuel Hailu</option>
+              </select>
+            </div>
+
+            <div class="checkin-field">
+              <label for="checkin-date">Visit Date / ቀን</label>
+              <input type="date" id="checkin-date" name="visitDate" value="2026-12-16" />
+            </div>
+
+            <div class="checkin-field">
+              <label for="checkin-time">Arrival Time / ሰዓት</label>
+              <input type="time" id="checkin-time" name="visitTime" value="12:15" />
+            </div>
+          </div>
+
+          <button type="submit" class="checkin-confirm-btn">Confirm Online Check-In / አረጋግጥ</button>
+        </form>
+
+        <div id="checkin-confirmed" class="checkin-status-banner">
+          &#10003; Online Check-In Confirmed! Queue Number: <strong>#04</strong> — Please report to reception upon arrival.
+        </div>
+      </section>
+
+      <section class="dash-card">
+        <h3>My Laboratory &amp; Diagnostic Results / የላቦራቶሪ ውጤቶች</h3>
+        <div class="table-scroll">
+          <table class="lab-table">
+            <thead>
+              <tr>
+                <th>Report ID</th>
+                <th>Test Name / የምርመራ አይነት</th>
+                <th>Date / ቀን</th>
+                <th>Result / ውጤት</th>
+                <th>Status</th>
+                <th>Doctor Note / ማብራሪያ</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>LAB-901</strong></td>
+                <td>Complete Blood Count (CBC)</td>
+                <td>2026-12-14</td>
+                <td>WBC: 6.8 x10³/µL | Hgb: 14.2 g/dL</td>
+                <td><span class="status-pill">Ready</span></td>
+                <td>
+                  <details class="note-toggle">
+                    <summary>View Note</summary>
+                    <p>All blood parameters are within normal healthy limits. No follow-up medication required.</p>
+                  </details>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>LAB-902</strong></td>
+                <td>Fasting Blood Glucose</td>
+                <td>2026-12-14</td>
+                <td>92 mg/dL (Ref: 70–99 mg/dL)</td>
+                <td><span class="status-pill">Ready</span></td>
+                <td>
+                  <details class="note-toggle">
+                    <summary>View Note</summary>
+                    <p>Normal fasting glucose level. Continue balanced nutrition and regular hydration.</p>
+                  </details>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>LAB-903</strong></td>
+                <td>Blood Pressure &amp; Vitals</td>
+                <td>2026-12-10</td>
+                <td>118 / 76 mmHg | Pulse: 72 bpm</td>
+                <td><span class="status-pill">Ready</span></td>
+                <td>
+                  <details class="note-toggle">
+                    <summary>View Note</summary>
+                    <p>Stable blood pressure and heart rate recorded during outpatient consultation.</p>
+                  </details>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Eftah Hospital (ኤፍታሕ ሆስፒታል) | Prepared by: ABAYNESH MEKONEN | ID: UGR/194331/17 | Section: 1</p>
+  </footer>
+</body>
+</html>

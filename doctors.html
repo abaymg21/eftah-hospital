@@ -1,123 +1,145 @@
 <!DOCTYPE html>
-<html lang="am">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ኤፍታሕ ሆስፒታል | Eftah Hospital - Doctors</title>
+  <title>Doctors | ኤፍታሕ ሆስፒታል - Eftah Hospital</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <div class="nav-wrap">
-      <div class="brand">ኤፍታሕ ሆስፒታል | Eftah Hospital</div>
-      <nav>
-        <a href="index.html">መነሻ | Home</a>
-        <a href="departments.html">ክፍሎች | Departments</a>
-        <a href="doctors.html" class="active">ሐኪሞች | Doctors</a>
-        <a href="appointments.html">ቀጠሮ | Appointments</a>
-        <a href="contact.html">አድራሻ | Contact</a>
-      </nav>
-    </div>
+  <header class="site-header">
+    <nav class="site-nav">
+      <a href="index.html" class="brand-logo">ኤፍታሕ ሆስፒታል | Eftah Hospital</a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home / መነሻ</a></li>
+        <li><a href="departments.html">Departments / ክፍሎች</a></li>
+        <li><a href="doctors.html" class="nav-active">Doctors / ሐኪሞች</a></li>
+        <li><a href="appointments.html">Appointments / ቀጠሮ</a></li>
+        <li><a href="portal.html">Patient Portal / የታካሚ ገጽ</a></li>
+        <li><a href="contact.html">Contact / አግኙን</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main>
-    <section class="hero">
-      <h1>ሐኪሞቻችን | Our Medical Specialists</h1>
-      <p>
-        በኤፍታሕ ሆስፒታል የሚገኙ 6 ልምድ ያላቸው ሐኪሞች።
-        Meet our 6 experienced doctors at Eftah Hospital dedicated to patient-centered care.
-      </p>
-    </section>
+  <main class="page-main">
+    <div class="page-container">
+      <section class="hero-banner hero-banner-single">
+        <div class="hero-text">
+          <h1>ሐኪሞቻችን | Our Medical Specialists</h1>
+          <p>
+            በኤፍታሕ ሆስፒታል የሚገኙ 6 ልምድ ያላቸው ሐኪሞች። Meet our 6 experienced doctors at Eftah Hospital dedicated to patient-centered care.
+          </p>
+        </div>
+      </section>
 
-    <section class="grid">
-      <!-- Doctor 1 -->
-      <article class="card">
-        <img src="images/OIP (10).jpg" alt="ዶ/ር ሰላማዊት ታደሰ | Dr. Selamawit Tadesse" class="doctor-img" />
-        <h3>ዶ/ር ሰላማዊት ታደሰ | Dr. Selamawit Tadesse</h3>
-        <p><strong>ትምህርት | Qualification:</strong> MD, Internal Medicine Specialist</p>
-        <p><strong>ክፍል | Department:</strong> የውስጥ ደዌ | Internal Medicine</p>
-        <p><strong>ልምድ | Experience:</strong> 11 ዓመት | 11 Years Clinical Practice</p>
-        <p><strong>ትኩረት | Focus:</strong> Diabetes, hypertension, adult preventive care</p>
-        <p><strong>ቋንቋ | Languages:</strong> አማርኛ (Amharic), English</p>
-        <p><strong>ክፍል | Room:</strong> Block A, Room 104</p>
-        <p><strong>ቀናት | Clinic Days:</strong> Mon – Fri (8:30 AM – 4:00 PM)</p>
-        <a href="appointments.html" class="btn">ቀጠሮ ይያዙ | Book Appointment</a>
-      </article>
+      <section class="content-grid">
+        <article class="info-box">
+          <img src="images/OIP (5).jpg" alt="Dr. Selamawit Tadesse" class="doctor-img" />
+          <div class="card-body">
+            <h2>ዶ/ር ሰላማዊት ታደሰ | Dr. Selamawit Tadesse</h2>
+            <span class="doctor-role">ትምህርት | Qualification: MD, Internal Medicine Specialist</span>
+            <ul class="doctor-meta">
+              <li><strong>ክፍል | Department:</strong> የውስጥ ደዌ | Internal Medicine</li>
+              <li><strong>ልምድ | Experience:</strong> 11 ዓመት | 11 Years Clinical Practice</li>
+              <li><strong>ትኩረት | Focus:</strong> Diabetes, hypertension, adult preventive care</li>
+              <li><strong>ቋንቋ | Languages:</strong> አማርኛ (Amharic), English</li>
+              <li><strong>ክፍል | Room:</strong> Block A, Room 104</li>
+              <li><strong>ቀናት | Clinic Days:</strong> Mon – Fri (8:30 AM – 4:00 PM)</li>
+            </ul>
+            <a href="appointments.html" class="card-action-btn">ቀጠሮ ይያዙ | Book Appointment</a>
+          </div>
+        </article>
 
-      <!-- Doctor 2 -->
-      <article class="card">
-        <img src="images/OIP (7).jpg" alt="ዶ/ር ሃና ገብረመድህን | Dr. Hana Gebremedhin" class="doctor-img" />
-        <h3>ዶ/ር ሃና ገብረመድህን | Dr. Hana Gebremedhin</h3>
-        <p><strong>ትምህርት | Qualification:</strong> MD, Pediatrician</p>
-        <p><strong>ክፍል | Department:</strong> የሕፃናት ሕክምና | Pediatrics</p>
-        <p><strong>ልምድ | Experience:</strong> 9 ዓመት | 9 Years Child &amp; Neonatal Care</p>
-        <p><strong>ትኩረት | Focus:</strong> Newborn care, vaccinations, child nutrition</p>
-        <p><strong>ቋንቋ | Languages:</strong> አማርኛ፣ ትግርኛ | Amharic, Tigrigna, English</p>
-        <p><strong>ክፍል | Room:</strong> Block B, Room 102</p>
-        <p><strong>ቀናት | Clinic Days:</strong> Mon, Wed, Fri (8:30 AM – 4:30 PM)</p>
-        <a href="appointments.html" class="btn">ቀጠሮ ይያዙ | Book Appointment</a>
-      </article>
+        <article class="info-box">
+          <img src="images/OIP (11).jpg" alt="Dr. Hana Gebremedhin" class="doctor-img" />
+          <div class="card-body">
+            <h2>ዶ/ር ሃና ገብረመድህን | Dr. Hana Gebremedhin</h2>
+            <span class="doctor-role">ትምህርት | Qualification: MD, Pediatrician</span>
+            <ul class="doctor-meta">
+              <li><strong>ክፍል | Department:</strong> የሕፃናት ሕክምና | Pediatrics</li>
+              <li><strong>ልምድ | Experience:</strong> 9 ዓመት | 9 Years Child &amp; Neonatal Care</li>
+              <li><strong>ትኩረት | Focus:</strong> Newborn care, vaccinations, child nutrition</li>
+              <li><strong>ቋንቋ | Languages:</strong> አማርኛ፣ ትግርኛ | Amharic, Tigrigna, English</li>
+              <li><strong>ክፍል | Room:</strong> Block B, Room 102</li>
+              <li><strong>ቀናት | Clinic Days:</strong> Mon, Wed, Fri (8:30 AM – 4:30 PM)</li>
+            </ul>
+            <a href="appointments.html" class="card-action-btn">ቀጠሮ ይያዙ | Book Appointment</a>
+          </div>
+        </article>
 
-      <!-- Doctor 3 -->
-      <article class="card">
-        <img src="images/OIP (3).jpg" alt="ዶ/ር ዳዊት በቀለ | Dr. Dawit Bekele" class="doctor-img" />
-        <h3>ዶ/ር ዳዊት በቀለ | Dr. Dawit Bekele</h3>
-        <p><strong>ትምህርት | Qualification:</strong> MD, Consultant Cardiologist</p>
-        <p><strong>ክፍል | Department:</strong> የልብ ሕክምና | Cardiology</p>
-        <p><strong>ልምድ | Experience:</strong> 14 ዓመት | 14 Years Cardiovascular Medicine</p>
-        <p><strong>ትኩረት | Focus:</strong> Heart screenings, ECG, blood pressure care</p>
-        <p><strong>ቋንቋ | Languages:</strong> አማርኛ | Amharic, English</p>
-        <p><strong>ክፍል | Room:</strong> Block A, Room 205</p>
-        <p><strong>ቀናት | Clinic Days:</strong> Tue &amp; Thu (9:00 AM – 3:00 PM)</p>
-        <a href="appointments.html" class="btn">ቀጠሮ ይያዙ | Book Appointment</a>
-      </article>
+        <article class="info-box">
+          <img src="images/OIP (4).jpg" alt="Dr. Dawit Bekele" class="doctor-img" />
+          <div class="card-body">
+            <h2>ዶ/ር ዳዊት በቀለ | Dr. Dawit Gebreegziabher <br></h2>
+            <span class="doctor-role">ትምህርት | Qualification: MD, Consultant Cardiologist</span>
+            <ul class="doctor-meta">
+              <li><strong>ክፍል | Department:</strong> የልብ ሕክምና | Cardiology</li>
+              <li><strong>ልምድ | Experience:</strong> 14 ዓመት | 14 Years Cardiovascular Medicine</li>
+              <li><strong>ትኩረት | Focus:</strong> Heart screenings, ECG, blood pressure care</li>
+              <li><strong>ቋንቋ | Languages:</strong> አማርኛ | Amharic, English</li>
+              <li><strong>ክፍል | Room:</strong> Block A, Room 205</li>
+              <li><strong>ቀናት | Clinic Days:</strong> Tue &amp; Thu (9:00 AM – 3:00 PM)</li>
+            </ul>
+            <a href="appointments.html" class="card-action-btn">ቀጠሮ ይያዙ | Book Appointment</a>
+          </div>
+        </article>
 
-      <!-- Doctor 4 -->
-      <article class="card">
-        <img src="images/OIP (5).jpg" alt="ዶ/ር ቤተልሄም ከበደ | Dr. Bethlehemwork Kebede" class="doctor-img" />
-        <h3>ዶ/ር ቤተልሄም ከበደ | Dr. Bethlehemwork Kebede</h3>
-        <p><strong>ትምህርት | Qualification:</strong> MD, OB/GYN Specialist</p>
-        <p><strong>ክፍል | Department:</strong> ማዋለድ እና ሴቶች | Maternity &amp; Gynecology</p>
-        <p><strong>ልምድ | Experience:</strong> 10 ዓመት | 10 Years Women's Health</p>
-        <p><strong>ትኩረት | Focus:</strong> Prenatal care, safe delivery, women's health</p>
-        <p><strong>ቋንቋ | Languages:</strong> አማርኛ፣ አፋን ኦሮሞ | Amharic, Afaan Oromo, English</p>
-        <p><strong>ክፍል | Room:</strong> Maternity Wing, Room 108</p>
-        <p><strong>ቀናት | Clinic Days:</strong> Mon – Thu (9:00 AM – 3:30 PM)</p>
-        <a href="appointments.html" class="btn">ቀጠሮ ይያዙ | Book Appointment</a>
-      </article>
+        <article class="info-box">
+          <img src="images/OIP (10).jpg" alt="Dr. Bethlehemwork Kebede" class="doctor-img" />
+          <div class="card-body">
+            <h2>ዶ/ር ቤተልሄም ከበደ | Dr. Bethlehemwork Kebede</h2>
+            <span class="doctor-role">ትምህርት | Qualification: MD, OB/GYN Specialist</span>
+            <ul class="doctor-meta">
+              <li><strong>ክፍል | Department:</strong> ማዋለድ እና ሴቶች | Maternity &amp; Gynecology</li>
+              <li><strong>ልምድ | Experience:</strong> 10 ዓመት | 10 Years Women's Health</li>
+              <li><strong>ትኩረት | Focus:</strong> Prenatal care, safe delivery, women's health</li>
+              <li><strong>ቋንቋ | Languages:</strong> አማርኛ፣ አፋን ኦሮሞ | Amharic, Afaan Oromo, English</li>
+              <li><strong>ክፍል | Room:</strong> Maternity Wing, Room 108</li>
+              <li><strong>ቀናት | Clinic Days:</strong> Mon – Thu (9:00 AM – 3:30 PM)</li>
+            </ul>
+            <a href="appointments.html" class="card-action-btn">ቀጠሮ ይያዙ | Book Appointment</a>
+          </div>
+        </article>
 
-      <!-- Doctor 5 -->
-      <article class="card">
-        <img src="images/OIP (4).jpg" alt="ዶ/ር ዮናስ አለማየሁ | Dr. Yonas Alemayehu" class="doctor-img" />
-        <h3>ዶ/ር ዮናስ አለማየሁ | Dr. Yonas Alemayehu</h3>
-        <p><strong>ትምህርት | Qualification:</strong> MD, General Surgeon</p>
-        <p><strong>ክፍል | Department:</strong> ጠቅላላ ቀዶ ሕክምና | General Surgery</p>
-        <p><strong>ልምድ | Experience:</strong> 12 ዓመት | 12 Years Surgical Care</p>
-        <p><strong>ትኩረት | Focus:</strong> Emergency trauma, abdominal surgery, recovery</p>
-        <p><strong>ቋንቋ | Languages:</strong> አማርኛ | Amharic, English</p>
-        <p><strong>ክፍል | Room:</strong> Block C, Room 210</p>
-        <p><strong>ቀናት | Clinic Days:</strong> Wed &amp; Sat (9:00 AM – 1:00 PM)</p>
-        <a href="appointments.html" class="btn">ቀጠሮ ይያዙ | Book Appointment</a>
-      </article>
+        <article class="info-box">
+          <img src="images/OIP (3).jpg" alt="Dr. Yonas Alemayehu" class="doctor-img" />
+          <div class="card-body">
+            <h2>ዶ/ር ዮናስ አለማየሁ | Dr. Yonas Alemayehu</h2>
+            <span class="doctor-role">ትምህርት | Qualification: MD, General Surgeon</span>
+            <ul class="doctor-meta">
+              <li><strong>ክፍል | Department:</strong> ጠቅላላ ቀዶ ሕክምና | General Surgery</li>
+              <li><strong>ልምድ | Experience:</strong> 12 ዓመት | 12 Years Surgical Care</li>
+              <li><strong>ትኩረት | Focus:</strong> Emergency trauma, abdominal surgery, recovery</li>
+              <li><strong>ቋንቋ | Languages:</strong> አማርኛ | Amharic, English</li>
+              <li><strong>ክፍል | Room:</strong> Block C, Room 210</li>
+              <li><strong>ቀናት | Clinic Days:</strong> Wed &amp; Sat (9:00 AM – 1:00 PM)</li>
+            </ul>
+            <a href="appointments.html" class="card-action-btn">ቀጠሮ ይያዙ | Book Appointment</a>
+          </div>
+        </article>
 
-      <!-- Doctor 6 -->
-      <article class="card">
-        <img src="images/OIP (8).jpg" alt="ዶ/ር ሳሙኤል ኃይሉ | Dr. Samuel Hailu" class="doctor-img" />
-        <h3>ዶ/ር ሳሙኤል ኃይሉ | Dr. Samuel Hailu</h3>
-        <p><strong>ትምህርት | Qualification:</strong> MD, Clinical Pathologist</p>
-        <p><strong>ክፍል | Department:</strong> ፋርማሲ እና ላቦራቶሪ | Pharmacy &amp; Lab</p>
-        <p><strong>ልምድ | Experience:</strong> 8 ዓመት | 8 Years Clinical Diagnostics</p>
-        <p><strong>ትኩረት | Focus:</strong> Lab diagnostics, quality control, medication safety</p>
-        <p><strong>ቋንቋ | Languages:</strong> አማርኛ | Amharic, English</p>
-        <p><strong>ክፍል | Room:</strong> Diagnostic Wing, Lab 1</p>
-        <p><strong>ቀናት | Clinic Days:</strong> Daily Shift (8:00 AM – 5:00 PM)</p>
-        <a href="appointments.html" class="btn">ቀጠሮ ይያዙ | Book Appointment</a>
-      </article>
-    </section>
+        <article class="info-box">
+          <img src="images/OIP (8).jpg" alt="Dr. Samuel Hailu" class="doctor-img" />
+          <div class="card-body">
+            <h2>ዶ/ር ሳሙኤል ኃይሉ | Dr. Samuel Hailu</h2>
+            <span class="doctor-role">ትምህርት | Qualification: MD, Clinical Pathologist</span>
+            <ul class="doctor-meta">
+              <li><strong>ክፍል | Department:</strong> ፋርማሲ እና ላቦራቶሪ | Pharmacy &amp; Lab</li>
+              <li><strong>ልምድ | Experience:</strong> 8 ዓመት | 8 Years Clinical Diagnostics</li>
+              <li><strong>ትኩረት | Focus:</strong> Lab diagnostics, quality control, medication safety</li>
+              <li><strong>ቋንቋ | Languages:</strong> አማርኛ | Amharic, English</li>
+              <li><strong>ክፍል | Room:</strong> Diagnostic Wing, Lab 1</li>
+              <li><strong>ቀናት | Clinic Days:</strong> Daily Shift (8:00 AM – 5:00 PM)</li>
+            </ul>
+            <a href="appointments.html" class="card-action-btn">ቀጠሮ ይያዙ | Book Appointment</a>
+          </div>
+        </article>
+      </section>
+    </div>
   </main>
 
-  <footer>
-    <p>ኤፍታሕ ሆስፒታል | Eftah Hospital &copy; 2026 | Medical Directory</p>
+  <footer class="site-footer">
+    <p>&copy; 2026 Eftah Hospital (ኤፍታሕ ሆስፒታል) </p>
   </footer>
 </body>
 </html>

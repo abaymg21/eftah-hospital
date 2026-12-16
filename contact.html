@@ -1,79 +1,73 @@
 <!DOCTYPE html>
-<html lang="am">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ኤፍታሕ ሆስፒታል | Eftah Hospital - Contact</title>
+  <title>Contact | ኤፍታሕ ሆስፒታል - Eftah Hospital</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <div class="nav-wrap">
-      <div class="brand">ኤፍታሕ ሆስፒታል | Eftah Hospital</div>
-      <nav>
-        <a href="index.html">መነሻ | Home</a>
-        <a href="departments.html">ክፍሎች | Departments</a>
-        <a href="doctors.html">ሐኪሞች | Doctors</a>
-        <a href="appointments.html">ቀጠሮ | Appointments</a>
-        <a href="contact.html" class="active">አድራሻ | Contact</a>
-      </nav>
-    </div>
+  <header class="site-header">
+    <nav class="site-nav">
+      <a href="index.html" class="brand-logo">ኤፍታሕ ሆስፒታል | Eftah Hospital</a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home / መነሻ</a></li>
+        <li><a href="departments.html">Departments / ክፍሎች</a></li>
+        <li><a href="doctors.html">Doctors / ሐኪሞች</a></li>
+        <li><a href="appointments.html">Appointments / ቀጠሮ</a></li>
+        <li><a href="portal.html">Patient Portal / የታካሚ ገጽ</a></li>
+        <li><a href="contact.html" class="nav-active">Contact / አግኙን</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main>
-    <section class="hero">
-      <h1>አድራሻ እና መገኛ | Contact &amp; Location</h1>
-      <p>
-        የኤፍታሕ ሆስፒታል የመቀበያ ክፍል፣ የድንገተኛ አምቡላንስ እና የአድራሻ መረጃ።
-        Get in touch with Eftah Hospital reception, emergency ambulance dispatch, or visitor desks.
-      </p>
-    </section>
+  <main class="page-main">
+    <div class="page-container">
+      <section class="hero-banner hero-banner-single">
+        <div class="hero-text">
+          <h1>Contact Eftah Hospital | ያግኙን</h1>
+          <p>Reach out to our reception desk, patient support team, or diagnostic center.</p>
+        </div>
+      </section>
 
-    <div class="grid">
-      <article class="card">
-        <h3>ድንገተኛ ሕክምና | Emergency &amp; Trauma</h3>
-        <p><strong>ስልክ | Hotline:</strong> +251-900-000-111</p>
-        <p><strong>አምቡላንስ | Ambulance:</strong> +251-900-000-112</p>
-        <p><em>24 ሰዓት ክፍት | Available 24 hours daily, including holidays.</em></p>
-      </article>
+      <section class="content-grid">
+        <article class="info-box">
+          <img src="images/th.jpg" alt="Eftah Hospital Reception and Location" class="card-img" />
+          <div class="card-body">
+            <h2>Hospital Details / አድራሻ</h2>
+            <p><strong>Location:</strong> Mekelle, Tigray, Ethiopia</p>
+            <p><strong>Phone:</strong> +251 34 440 0000</p>
+            <p><strong>Emergency Hotline:</strong> +251-900-000-111</p>
+            <p><strong>Email:</strong> info@eftahhospital.et</p>
+          </div>
+        </article>
 
-      <article class="card">
-        <h3>አጠቃላይ መረጃ | General Enquiries</h3>
-        <p><strong>መቀበያ | Reception Desk:</strong> +251-900-000-222</p>
-        <p><strong>ኢሜይል | Email:</strong> info@eftahhospital.example</p>
-        <p><strong>ሰዓት | Hours:</strong> ሰኞ – ቅዳሜ (8:00 AM – 6:00 PM)</p>
-      </article>
-
-      <article class="card">
-        <h3>የሆስፒታል አድራሻ | Hospital Location</h3>
-        <p><strong>አድራሻ | Address:</strong> Main Health Avenue, Building 4</p>
-        <p><strong>ከተማ | City:</strong> አዲስ አበባ | Addis Ababa, Ethiopia</p>
-        <p><strong>የጎብኝዎች ሰዓት | Visiting Hours:</strong> 10 AM – 12 PM &amp; 4 PM – 7 PM</p>
-      </article>
+        <article class="info-box">
+          <img src="images/contact-us-concept.jpg" alt="Patient Support Desk" class="card-img" />
+          <div class="card-body">
+            <h2>Send a Message / መልዕክት ይላኩ</h2>
+            <form action="#message-sent" method="get" class="portal-form">
+              <div class="form-row">
+                <label for="contact-name">Your Name / ስም</label>
+                <input type="text" id="contact-name" name="name" required placeholder="Your full name" />
+              </div>
+              <div class="form-row">
+                <label for="contact-msg">Message / መልዕክት</label>
+                <input type="text" id="contact-msg" name="message" required placeholder="How can we help?" />
+              </div>
+              <button type="submit" class="portal-submit-btn">Send Message / ላክ</button>
+            </form>
+            <div id="message-sent" class="checkin-status-banner">
+              &#10003; Thank you! Your message has been recorded for our support desk.
+            </div>
+          </div>
+        </article>
+      </section>
     </div>
-
-    <section class="card" style="margin-top: 2rem;">
-      <h3>መልዕክት ይላኩልን | Send Us a Message</h3>
-      <form action="#" method="post" style="margin-top: 1rem;">
-        <p>
-          <label for="cname">ስምዎ | Your Name:</label>
-          <input type="text" id="cname" name="cname" required placeholder="Full Name / ሙሉ ስም" />
-        </p>
-        <p>
-          <label for="cemail">ኢሜይል | Email Address:</label>
-          <input type="email" id="cemail" name="cemail" required placeholder="email@example.com" style="width:100%; padding:0.65rem; border:1px solid #cbd5e1; border-radius:5px;" />
-        </p>
-        <p>
-          <label for="cmsg">መልዕክት | Message / Inquiry:</label>
-          <textarea id="cmsg" name="cmsg" rows="4" required placeholder="Type your message here / መልዕክትዎን እዚህ ይጻፉ..."></textarea>
-        </p>
-        <button type="submit">መልዕክት ላክ | Send Message</button>
-      </form>
-    </section>
   </main>
 
-  <footer>
-    <p>ኤፍታሕ ሆስፒታል | Eftah Hospital &copy; 2026 | Patient Services</p>
+  <footer class="site-footer">
+    <p>&copy; 2026 Eftah Hospital (ኤፍታሕ ሆስፒታል) | Prepared by: ABAYNESH MEKONEN | ID: UGR/194331/17 | Section: 1</p>
   </footer>
 </body>
 </html>

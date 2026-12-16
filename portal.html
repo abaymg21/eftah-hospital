@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patient Portal | ኤፍታሕ ሆስፒታል - Eftah Hospital</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav">
+      <a href="index.html" class="brand-logo">ኤፍታሕ ሆስፒታል | Eftah Hospital</a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home / መነሻ</a></li>
+        <li><a href="departments.html">Departments / ክፍሎች</a></li>
+        <li><a href="doctors.html">Doctors / ሐኪሞች</a></li>
+        <li><a href="appointments.html">Appointments / ቀጠሮ</a></li>
+        <li><a href="portal.html" class="nav-active">Patient Portal / የታካሚ ገጽ</a></li>
+        <li><a href="contact.html">Contact / አግኙን</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <div class="portal-shell">
+      <section class="portal-panel">
+        <div class="top-anchor-nav">
+          <a href="#signin-section" class="top-anchor-btn">Sign In / ግባ</a>
+          <a href="#create-section" class="top-anchor-btn">Create Account / መለያ ይፍጠሩ</a>
+        </div>
+
+        <!-- SIGN IN SECTION -->
+        <div id="signin-section" class="anchor-target">
+          <h1 class="portal-title">Patient Account Login / የታካሚ መግቢያ</h1>
+          <p class="portal-subtitle">
+            Sign in with your Patient ID or Email to check in online and view your laboratory results.
+          </p>
+
+          <div class="portal-demo-box">
+            <strong>Sample Account:</strong> Patient ID <code>PAT-1001</code> or Email <code>abaynesh@eftah.com</code>
+          </div>
+
+          <form action="dashboard.html" method="get" class="portal-form">
+            <div class="form-row">
+              <label for="login-patient-id">Patient ID or Email / የታካሚ መለያ ወይም ኢሜይል</label>
+              <input
+                type="text"
+                id="login-patient-id"
+                name="patientId"
+                required
+                placeholder="PAT-1001 or abaynesh@eftah.com"
+              />
+            </div>
+
+            <div class="form-row">
+              <label for="login-password">Password / የይለፍ ቃል</label>
+              <input
+                type="password"
+                id="login-password"
+                name="password"
+                required
+                placeholder="Enter password"
+              />
+            </div>
+
+            <button type="submit" class="portal-submit-btn">Sign In / ወደ መለያ ግባ</button>
+          </form>
+        </div>
+
+        <hr class="section-divider" />
+
+        <!-- CREATE ACCOUNT SECTION -->
+        <div id="create-section" class="anchor-target">
+          <h2 class="portal-title">Create Patient Account / የታካሚ መለያ ይፍጠሩ</h2>
+          <p class="portal-subtitle">
+            Create a new patient profile to check in online and access your hospital results.
+          </p>
+
+          <form action="dashboard.html" method="get" class="portal-form">
+            <div class="form-row">
+              <label for="reg-fullname">Full Name / ሙሉ ስም</label>
+              <input
+                type="text"
+                id="reg-fullname"
+                name="fullName"
+                required
+                placeholder="e.g. Abaynesh Mekonen"
+              />
+            </div>
+
+            <div class="form-row">
+              <label for="reg-email-phone">Email or Phone / ኢሜይል ወይም ስልክ</label>
+              <input
+                type="text"
+                id="reg-email-phone"
+                name="contact"
+                required
+                placeholder="e.g. abaynesh@eftah.com or +251 9..."
+              />
+            </div>
+
+            <div class="form-row">
+              <label for="reg-blood">Blood Type / የደም አይነት</label>
+              <select id="reg-blood" name="bloodType">
+                <option value="O+">O+</option>
+                <option value="O-">O-</option>
+                <option value="A+">A+</option>
+                <option value="A-">A-</option>
+                <option value="B+">B+</option>
+                <option value="B-">B-</option>
+                <option value="AB+">AB+</option>
+                <option value="AB-">AB-</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <label for="reg-password">Create Password / የይለፍ ቃል ይፍጠሩ</label>
+              <input
+                type="password"
+                id="reg-password"
+                name="password"
+                required
+                placeholder="Create a password"
+              />
+            </div>
+
+            <button type="submit" class="portal-submit-btn">Create Account / መለያ ይፍጠሩ</button>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Eftah Hospital (ኤፍታሕ ሆስፒታል) | Prepared by: ABAYNESH MEKONEN | ID: UGR/194331/17 | Section: 1</p>
+  </footer>
+</body>
+</html>
